@@ -16,7 +16,7 @@ Public Sub Test_ADODB()
     'Saisie le mot de passe PostgeSQL
     dbPassword = InputBox( _
         "Saisissez le mot de passe PostgreSQL :", _
-        "Connexion PostgreSQL"_
+        "Connexion PostgreSQL" _
     )
 
     If Len(dbPassword) = 0 Then
@@ -38,8 +38,8 @@ Public Sub Test_ADODB()
     cn.Open connectionString
 
     If cn.State = 1 Then
-        MsgBox "Connexion PostgreSQL établie avec succès !",
-            vbInformation,
+        MsgBox "Connexion PostgreSQL établie avec succès !", _
+            vbInformation, _
             "Sales Reporting Manager"
     End If
 
