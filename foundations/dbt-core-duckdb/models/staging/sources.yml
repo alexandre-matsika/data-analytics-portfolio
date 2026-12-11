@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: ecommerce
+    schema: raw
+    description: Données chargées directement avec DuckDB.
+
+    tables:
+      - name: orders
+        description: Données brutes des commandes.

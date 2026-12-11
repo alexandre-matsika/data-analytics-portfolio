@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# dbt
+target/
+logs/
+dbt_packages/
+.user.yml
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+
+# Environment variables
+.env
+
+# Local files
+.DS_Store
+Thumbs.db

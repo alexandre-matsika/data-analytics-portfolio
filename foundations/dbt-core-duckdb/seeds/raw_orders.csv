@@ -1,0 +1,9 @@
+order_id,customer_id,order_date,amount,status
+101,1,2025-01-05,50,completed
+102,2,2025-01-06,80,completed
+103,1,2025-01-08,20,cancelled
+104,3,2025-01-10,120,completed
+105,2,2025-02-02,40,completed
+106,1,2025-02-05,30,completed
+107,3,2025-02-08,60,pending
+108,2,2025-02-10,25,refunded

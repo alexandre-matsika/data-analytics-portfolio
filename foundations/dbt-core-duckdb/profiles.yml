@@ -1,0 +1,9 @@
+retail_analytics:
+  target: dev
+
+  outputs:
+    dev:
+      type: duckdb
+      path: retail.duckdb
+      schema: main
+      threads: 4
